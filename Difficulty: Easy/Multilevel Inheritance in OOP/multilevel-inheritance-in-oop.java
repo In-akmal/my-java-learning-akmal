@@ -9,21 +9,21 @@ class Person {
 }
 
 class Employee extends Person {
-      protected int empId;
+    protected int empId;
 
-      public void setEmpId(int id) {
-          empId = id;
-      }
-  }
+    public void setEmpId(int id) {
+        empId = id;
+    }
+}
 
-  class Manager extends Employee {
-      protected int teamSize;
+class Manager extends Employee {
+    protected int teamSize;
 
-      public void setTeamSize(int size) {
-          teamSize = size;
-      }
+    public void setTeamSize(int size) {
+        teamSize = size;
+    }
 
-      public void display() {
-          System.out.println(name + " " + age + " " + empId + " " + teamSize);
-      }
-  }
+    public void display() {
+        System.out.println(name + " " + age + " " + empId + " " + teamSize);
+    }
+}
