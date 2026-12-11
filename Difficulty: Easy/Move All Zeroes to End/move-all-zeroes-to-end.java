@@ -1,21 +1,15 @@
 class Solution {
     void pushZerosToEnd(int[] arr) {
         // code here
-        int[] arr1 =new int[arr.length];
-        int j=0;
+        int insertpos=0;
         for(int i=0; i<arr.length; i++){
-            if(arr[i] != 0){
-                arr1[j]=arr[i];
-                j++;
+            if(arr[i]!=0){
+                int temp = arr[insertpos];
+                arr[insertpos]=arr[i];
+                arr[i]=temp;
+                
+                insertpos++;
             }
-            
-        }
-        
-        
-        
-        for(int i=0; i<arr1.length; i++){
-            arr[i]=arr1[i];
-        
         }
     }
 }
