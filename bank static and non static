@@ -1,0 +1,34 @@
+public class main{
+    public static void main(String[] args){
+        BankAccount acc1 = new BankAccount("arav", 10000.0);
+        BankAccount acc2 = new BankAccount("akmal",15000);
+        acc1.displayBalance();
+        acc2.displayBalance();
+
+        BankAccount.interestRate=5.5;
+
+        System.out.println("After new interest");
+        acc1.applyInterest();
+        acc2.applyInterest();
+
+        acc1.displayBalance();
+        acc2.displayBalance();
+    }
+}
+class BankAccount{
+    static double interestRate=4.0;
+    String accountHolder;
+    double balance;
+
+    public BankAccount(String accountHolder, double balance){
+        this.accountHolder=accountHolder;
+        this.balance=balance;
+        
+    }
+    public void applyInterest(){
+        balance += balance*(interestRate/100);
+    }
+    public void displayBalance(){
+        System.out.println("Holder"+accountHolder+"Balance"+balance+"interest Rate"+interestRate+"%");
+    }
+}
