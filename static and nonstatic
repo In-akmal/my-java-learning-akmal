@@ -1,0 +1,26 @@
+public class main {
+   public static void main(String[] args){
+      Employee emp1= new Employee("Aarav",75000.0);
+      Employee emp2 = new Employee("priya",82000.0);
+      Employee.companyName="Global tech";
+
+      System.out.println("after");
+      emp1.displayDetails();
+      emp2.displayDetails();
+   }
+}
+class Employee{
+   static String companyName = "techcrop";
+   String employeeName;
+   double salary;
+
+public Employee(String employeeName, double salary) {
+
+      this.employeeName = employeeName;
+      this.salary=salary;
+}
+
+   public void displayDetails(){
+      System.out.println("company"+companyName+" d"+employeeName+""+salary);
+   }
+}
