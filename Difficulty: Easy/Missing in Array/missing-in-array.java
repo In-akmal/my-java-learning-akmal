@@ -1,17 +1,14 @@
 class Solution {
-    int missingNum(int arr[]) {
-        int j=1;
-        Arrays.sort(arr);
-        for(int i=0;i<arr.length;i++){
-            if(arr[i]==j){
-                j++;
-            }
-            else{
-                break;
-            }
-        }
+  int missingNum(int arr[]) {
+    // code here
+    long n = arr.length + 1L;
+    long expectedSum = n * (n + 1L) / 2L;
+    long actualSum = 0L;
 
-        return j;
+    for (int x : arr) {
+      actualSum += x;
     }
 
+    return (int)(expectedSum - actualSum);
+  }
 }
