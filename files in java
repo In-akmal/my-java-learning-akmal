@@ -1,0 +1,36 @@
+import java.io.*;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        File file = new File("Java.txt");
+    
+try {
+            file.createNewFile();
+
+        if (file.exists()) {
+
+            System.out.println("Name: " + file.getName());
+
+            System.out.println(
+                "Path: " + file.getAbsolutePath()
+            );
+
+            System.out.println(
+                "Size: " + file.length() + " bytes"
+            );
+
+            System.out.println(
+                "Readable: " + file.canRead()
+            );
+
+        } else {
+            System.out.println("File does not exist");
+        }
+}catch (IOException e) {
+            System.out.println("Error creating file");
+        }
+        
+    }
+}
